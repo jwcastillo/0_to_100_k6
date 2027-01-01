@@ -1,6 +1,6 @@
 module github.com/grafana/quickpizza/k6/extension
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/grafana/quickpizza v0.0.5
@@ -25,7 +25,7 @@ require (
 	github.com/spf13/afero v1.1.2 // indirect
 	github.com/stretchr/testify v1.8.3 // indirect
 	golang.org/x/sys v0.8.0 // indirect
-	golang.org/x/text v0.9.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/time v0.3.0 // indirect
 	gopkg.in/guregu/null.v3 v3.3.0 // indirect
 )
